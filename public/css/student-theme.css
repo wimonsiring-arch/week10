@@ -1,0 +1,133 @@
+/* theme-signature: wimonsiri-warm-editorial */
+:root {
+    --student-theme-id: wimonsiri-warm-editorial;
+    --student-primary: #a9472b; --student-bg: #f7f1e7; --student-text: #352a22;
+    --student-page: repeating-linear-gradient(0deg, #f7f1e7, #f7f1e7 28px, #efe5d7 29px);
+    --student-surface: #fffaf2; --student-surface-alt: #eee2d2; --student-hover: #f3e4d4;
+    --student-border: #d4c0aa; --student-heading: #8f3f24; --student-link: #9f4328;
+    --student-nav: #fffaf2; --student-nav-text: #352a22; --student-nav-muted: #756354;
+    --student-nav-shadow: 0 4px 0 #b45332; --student-hero: linear-gradient(120deg, #f2dfc5, #fff8ed);
+    --student-hero-text: #352a22; --student-hero-border: 1px solid #cba98b; --student-hero-radius: 4px;
+    --student-card-border: 1px solid #d9c8b5; --student-shadow: 0 12px 28px rgb(88 61 42 / .12);
+    --student-radius: 6px; --student-small-radius: 3px; --student-button-radius: 3px;
+    --student-button: #b45332; --student-button-text: #fffaf2; --student-button-shadow: 3px 3px 0 #6f3523;
+    --student-input: #fffdf8; --student-input-border: 1px solid #bfa58e; --student-input-radius: 3px;
+    --student-focus: #b4533228; --student-table-head: #755443; --student-table-head-text: #fffaf2;
+    --student-font: Georgia, "Noto Serif Thai", serif; --student-heading-font: Georgia, "Noto Serif Thai", serif;
+}
+.navbar-brand { letter-spacing: .03em; }
+.navbar-brand::after { content: "  /  COURSE JOURNAL"; color: #b45332; font-size: .65rem; letter-spacing: .12em; }
+.hero { border-left: 8px solid #b45332 !important; }
+.card, article { border-top: 4px solid #b45332 !important; }
+h1, h2 { letter-spacing: -.025em; }
+
+:root {
+    --bs-primary: var(--student-primary);
+    --bs-body-bg: var(--student-bg);
+    --bs-body-color: var(--student-text);
+    --bs-border-color: var(--student-border);
+    --bs-link-color: var(--student-primary);
+}
+
+html { min-height: 100%; }
+body,
+body.bg-light {
+    min-height: 100vh;
+    margin: 0;
+    color: var(--student-text) !important;
+    background: var(--student-page) !important;
+    font-family: var(--student-font) !important;
+    line-height: 1.7;
+}
+
+.navbar,
+.navbar.bg-dark {
+    background: var(--student-nav) !important;
+    border-color: var(--student-border) !important;
+    box-shadow: var(--student-nav-shadow);
+}
+.navbar-brand {
+    color: var(--student-nav-text) !important;
+    font-family: var(--student-heading-font) !important;
+    font-weight: 800;
+}
+.navbar .nav-link { color: var(--student-nav-muted) !important; }
+.navbar .nav-link:hover,
+.navbar .nav-link:focus { color: var(--student-nav-text) !important; }
+
+main.container,
+body > main {
+    position: relative;
+    z-index: 1;
+}
+h1, h2, h3, h4, h5, h6 {
+    color: var(--student-heading) !important;
+    font-family: var(--student-heading-font) !important;
+}
+.hero {
+    position: relative;
+    overflow: hidden;
+    color: var(--student-hero-text) !important;
+    background: var(--student-hero) !important;
+    border: var(--student-hero-border) !important;
+    border-radius: var(--student-hero-radius) !important;
+    box-shadow: var(--student-shadow) !important;
+}
+.hero h1, .hero h2, .hero h3 { color: var(--student-hero-text) !important; }
+.card,
+article {
+    color: var(--student-text) !important;
+    background: var(--student-surface) !important;
+    border: var(--student-card-border) !important;
+    border-radius: var(--student-radius) !important;
+    box-shadow: var(--student-shadow) !important;
+}
+.card-header { background: var(--student-surface-alt) !important; }
+.table {
+    --bs-table-bg: var(--student-surface);
+    --bs-table-color: var(--student-text);
+    --bs-table-striped-bg: var(--student-surface-alt);
+    --bs-table-hover-bg: var(--student-hover);
+    border-color: var(--student-border) !important;
+}
+.table thead th {
+    color: var(--student-table-head-text) !important;
+    background: var(--student-table-head) !important;
+}
+.btn-primary {
+    color: var(--student-button-text) !important;
+    background: var(--student-button) !important;
+    border-color: transparent !important;
+    border-radius: var(--student-button-radius) !important;
+    box-shadow: var(--student-button-shadow) !important;
+}
+.btn-primary:hover,
+.btn-primary:focus { filter: brightness(.92); transform: translateY(-1px); }
+.btn-danger, .btn-success, .btn-secondary, .btn-outline-primary {
+    border-radius: var(--student-button-radius) !important;
+}
+.form-control,
+.form-select,
+textarea {
+    color: var(--student-text) !important;
+    background: var(--student-input) !important;
+    border: var(--student-input-border) !important;
+    border-radius: var(--student-input-radius) !important;
+}
+.form-control:focus,
+.form-select:focus,
+textarea:focus {
+    border-color: var(--student-primary) !important;
+    box-shadow: 0 0 0 .25rem var(--student-focus) !important;
+}
+.alert, .badge, .pagination .page-link { border-radius: var(--student-small-radius) !important; }
+.pagination .page-link { color: var(--student-primary); }
+.pagination .active > .page-link { background: var(--student-primary); border-color: var(--student-primary); }
+a { color: var(--student-link); }
+
+@media (max-width: 767.98px) {
+    .navbar .container { align-items: flex-start; gap: .75rem; }
+    .navbar-nav { flex-wrap: wrap; }
+    .hero { padding: 1.5rem !important; }
+    .card, article { border-radius: calc(var(--student-radius) * .8) !important; }
+}
